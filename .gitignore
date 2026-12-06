@@ -1,3 +1,13 @@
+# secrets: never commit these
 .env
-__pycache__/
+.env.*
+
+# python
 venv/
+.venv/
+__pycache__/
+*.pyc
+
+# personal chat logs written by the bot
+chat_history.json
+test_history.json

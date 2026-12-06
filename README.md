@@ -30,7 +30,7 @@ The methods, in the order they get used:
 ## Run it yourself
 
 ```
-pip install google-genai python-dotenv
+pip install -r requirements.txt
 ```
 
 Put your Gemini API key in a file called `.env` next to `chat.py`:
